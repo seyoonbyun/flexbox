@@ -1,0 +1,24 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* 페이지 전체를 flex 컨테이너로 */
+.main {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;  /* box1 ↔ sub-box 를 양 끝으로 */
+  align-items: flex-start;         /* 모두 위쪽 정렬 */
+}
+
+/* 오른쪽 두 박스(box2,box3)를 한 묶음으로 */
+.sub-box {
+  display: flex;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: green;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px;
+}

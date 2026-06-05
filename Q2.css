@@ -1,0 +1,23 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* 페이지 전체를 flex 컨테이너로 → 가로 좌·중·우 분배 */
+.main {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: green;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px;
+}
+
+/* align-self 로 박스마다 세로 위치를 따로 지정 → 대각선 */
+.box1 { align-self: flex-start; } /* 위    */
+.box2 { align-self: center;     } /* 가운데 */
+.box3 { align-self: flex-end;   } /* 아래  */

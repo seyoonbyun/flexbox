@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>flexbox 도전도전</title>
+  <style>
+    body { font-family: sans-serif; background: #f4f4f4; padding: 30px; }
+    h1 { text-align: center; }
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+    }
+    .card {
+      background: #fff;
+      padding: 16px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.1);
+    }
+    .card h2 { font-size: 16px; margin-bottom: 10px; text-align: center; }
+    iframe { width: 580px; height: 360px; border: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <h1>flexbox 도전도전 </h1>
+  <div class="grid">
+    <div class="card"><h2>문제 1</h2><iframe src="Q1.html"></iframe></div>
+    <div class="card"><h2>문제 2</h2><iframe src="Q2.html"></iframe></div>
+    <div class="card"><h2>문제 3</h2><iframe src="Q3.html"></iframe></div>
+    <div class="card"><h2>문제 4</h2><iframe src="Q4.html"></iframe></div>
+    <div class="card"><h2>문제 5</h2><iframe src="Q5.html"></iframe></div>
+  </div>
+</body>
+</html>

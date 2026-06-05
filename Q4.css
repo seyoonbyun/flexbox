@@ -1,0 +1,22 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* 자식 absolute 의 기준점 */
+.main {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px;
+  position: absolute;
+}
+
+/* box1: 왼쪽 위 모서리 */
+.box1 { top: 0;    left: 0;    background: green; }
+/* box2: 오른쪽 아래로 내려와 box1 과 겹침 */
+.box2 { top: 50px; left: 50px; background: #000; }

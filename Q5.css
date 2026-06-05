@@ -1,0 +1,31 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* 페이지 전체 → 회색 띠를 바닥으로 밀착 */
+.main {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+/* 하단 회색 띠: 내부 박스를 바닥 기준 정렬 */
+.bar {
+  height: 130px;
+  background: #888;
+  display: flex;
+  align-items: flex-end;   /* 박스 밑변을 띠 밑변에 맞춤 */
+  gap: 40px;
+  padding-left: 120px;
+}
+
+.box {
+  color: #fff;
+  font-size: 12px;
+  padding: 4px;
+}
+
+/* box1: 띠보다 키가 커서 위로 솟아오름 */
+.box1 { width: 100px; height: 160px; background: #000; }
+/* box2: 띠 안에 들어가는 작은 박스 */
+.box2 { width: 100px; height: 90px; background: green; }
